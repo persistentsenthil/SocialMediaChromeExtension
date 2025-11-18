@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Focus Timer",
+  "version": "1.0",
+  "description": "Stay focused on YouTube with breathing breaks",
+
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*"
+  ]
+}

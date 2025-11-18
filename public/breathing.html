@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Breathe</title>
+  <style>
+    body { margin:0; background:#000; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; color:white; font-family:system-ui; }
+    .circle { width:200px; height:200px; background:#3b82f6; border-radius:50%; animation: breathe 8s infinite; }
+    @keyframes breathe {
+      0%, 100% { transform: scale(0.8); }
+      50% { transform: scale(1.4); }
+    }
+    h1 { font-size:4rem; margin:40px 0; animation: text 8s infinite; }
+    @keyframes text { 0%,45% { content:"BREATHE IN"; } 55%,100% { content:"BREATHE OUT"; } }
+  </style>
+</head>
+<body>
+  <div class="circle"></div>
+  <h1 id="text">BREATHE IN</h1>
+  <h2>The time is UP</h2>
+  <script>
+    const text = document.getElementById('text');
+    setInterval(() => {
+      text.textContent = text.textContent === 'BREATHE IN' ? 'BREATHE OUT' : 'BREATHE IN';
+    }, 4000);
+  </script>
+</body>
+</html>

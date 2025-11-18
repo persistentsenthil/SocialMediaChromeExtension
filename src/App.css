@@ -1,0 +1,234 @@
+/* Animations */
+@keyframes growDown {
+  0% { transform: scaleY(0); }
+  100% { transform: scaleY(1); }
+}
+
+@keyframes growTop {
+  0% { transform: scaleY(1); }
+  100% { transform: scaleY(0); }
+}
+
+.animate-growDown {
+  animation: growDown 5s forwards;
+}
+
+.animate-growTop {
+  animation: growTop 5s forwards;
+}
+
+/* App Container */
+.app-container {
+  font-family: Arial, sans-serif;
+}
+
+/* Timer Display */
+.timer-display {
+  display: flex;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-family: monospace;
+  margin-bottom: 1rem;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.125rem;
+  z-index: 9999;
+  padding: 1.25rem;
+  box-sizing: border-box;
+}
+
+.overlay-message {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.25rem;
+}
+
+.overlay-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 0.625rem;
+}
+
+.overlay-button {
+  padding: 0.625rem 1.25rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.extend-button {
+  background-color: #28a745;
+  color: white;
+}
+
+.extend-button:hover {
+  background-color: #218838;
+}
+
+.close-button {
+  background-color: #dc3545;
+  color: white;
+}
+
+.close-button:hover {
+  background-color: #c82333;
+}
+
+/* Meditation Component */
+.meditation-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.meditation-rect {
+  width: 16rem;
+  height: 16rem;
+  background-color: #3b82f6;
+  transform-origin: top;
+}
+
+.meditation-text {
+  font-size: 2.25rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.meditation-count {
+  font-size: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.meditation-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.meditation-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.meditation-button.close-button {
+  background-color: #ef4444;
+}
+
+.meditation-button.close-button:hover {
+  background-color: #dc2626;
+}
+
+.meditation-button.continue-button {
+  background-color: #22c55e;
+}
+
+.meditation-button.continue-button:hover {
+  background-color: #16a34a;
+}
+
+/* Results Component */
+.results-container {
+  padding: 1.25rem;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.results-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #d1d5db;
+}
+
+.results-table-header {
+  background-color: #e5e7eb;
+}
+
+.results-table-cell {
+  border: 1px solid #d1d5db;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.results-table-row:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Popup Component */
+.popup-container {
+  width: 24rem;
+  height: 16rem;
+  padding: 1.25rem;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-input {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.popup-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.popup-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.start-button {
+  background-color: #3b82f6;
+}
+
+.start-button:hover {
+  background-color: #2563eb;
+}
+
+.results-button {
+  background-color: #6b7280;
+}
+
+.results-button:hover {
+  background-color: #4b5563;
+}
